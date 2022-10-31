@@ -4,6 +4,7 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
+(Hold ctrl nede for at åbne billede i nyt vindue)
 #### Lesson 1: 
 [Lesson 1](https://user-images.githubusercontent.com/103194631/198968953-8e54d208-f0c3-4810-b30f-439f7fc99c48.png)
 #### Lesson 2: 
