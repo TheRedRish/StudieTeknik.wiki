@@ -6,7 +6,7 @@
 
 ### Lesson 1: 
 
-[Lesson 1](https://user-images.githubusercontent.com/103194631/198968953-8e54d208-f0c3-4810-b30f-439f7fc99c48.png){:target="_blank"}
+[Lesson 1](https://user-images.githubusercontent.com/103194631/198968953-8e54d208-f0c3-4810-b30f-439f7fc99c48.png)`{:target="_blank"}`
 
 ### Lesson 2: 
 [Lesson 2](https://user-images.githubusercontent.com/103194631/198969451-efcbe692-c91a-4fb8-8aa7-baa4a3ea46ff.png){:target="_blank"}
