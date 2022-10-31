@@ -21,8 +21,8 @@
 [Lesson 5](https://user-images.githubusercontent.com/103194631/198971959-60ad4188-e26b-49a7-9c52-e7019b7602e4.png)
 
 ### Lesson 6: 
-[Lesson 6 1](https://user-images.githubusercontent.com/103194631/198973929-cc397818-d22c-44aa-b87a-9668e584f861.png)
-[Lesson 6 2](https://user-images.githubusercontent.com/103194631/198973522-fc1cab4a-f12a-4d9d-b2b6-b6e51ed9ed3f.png)
+[Lesson 6 1](https://user-images.githubusercontent.com/103194631/198973929-cc397818-d22c-44aa-b87a-9668e584f861.png)  
+[Lesson 6 2](https://user-images.githubusercontent.com/103194631/198973522-fc1cab4a-f12a-4d9d-b2b6-b6e51ed9ed3f.png)  
 [Lesson 6 3](https://user-images.githubusercontent.com/103194631/198973606-be022ee1-2159-4900-915d-2059ee646704.png)
 
 ### Lesson 7:
