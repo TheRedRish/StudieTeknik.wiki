@@ -42,3 +42,5 @@ Vælg "1. Søg efter fag" ved at skrive "1" og tryk på "enter"-knappen
 * #### Angiv fag  
   Du vil blive givet nogle valgmuligheder.  
 For at vælge skal du skrive ordet og trykke på "enter"-knappen (Vær opmærksom på store og små bogstaver)
+
+  Du vil nu se den givne lærere og elever for det valgte fag.
