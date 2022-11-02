@@ -40,7 +40,7 @@ Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Fi
   _1. Søg efter fag_  
 _2. Søg efter lærer_  
 _3. Søg efter elev_)  
-Vælg "1. Søg efter fag" ved at skrive "1" og tryk på "enter"-knappen
+Vælg "1. Søg efter fag" ved at *skrive "1"* og *tryk på "enter"*-knappen
 
 * #### Angiv fag  
   Du vil blive givet nogle valgmuligheder.  
