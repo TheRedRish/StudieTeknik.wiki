@@ -19,7 +19,7 @@
 
 * Case 1: Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
 
- Her er vandfaldsmodellen en god idé at bruge, da der kun er 1 udvikler, skal denne person skal igennem alle processerne selv. Eventuelle ændringer vil ikke forekomme hvis der er brugt ordentlig tid på opsætning og gennemtænkning af projektet. Det er ikke nødvendigt at opsætte processer for hvis deadlines ikke bliver opnået eller lignende, da der ikke arbejdes i et team og personen er enlig ansvarlig for hele processen.
+  Her er vandfaldsmodellen en god idé at bruge, da der kun er 1 udvikler, skal denne person skal igennem alle processerne selv. Eventuelle ændringer vil ikke forekomme hvis der er brugt ordentlig tid på opsætning og gennemtænkning af projektet. Det er ikke nødvendigt at opsætte processer for hvis deadlines ikke bliver opnået eller lignende, da der ikke arbejdes i et team og personen er enlig ansvarlig for hele processen.
 
 * Case 2: Et stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære. 
 
