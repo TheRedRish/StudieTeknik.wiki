@@ -17,14 +17,28 @@
 
 ### Softwareudviklingsmodeller:
 
-* Case 1: Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
+* #### Case 1: Jeg(eller firmaet) udvikler software til eget intern brug. Der anvendes kun en enkelt udvikler til formålet.
 
   Her er vandfaldsmodellen en god idé at bruge, da der kun er 1 udvikler, skal denne person skal igennem alle processerne selv. Eventuelle ændringer vil ikke forekomme hvis der er brugt ordentlig tid på opsætning og gennemtænkning af projektet. Det er ikke nødvendigt at opsætte processer for hvis deadlines ikke bliver opnået eller lignende, da der ikke arbejdes i et team og personen er enlig ansvarlig for hele processen.
 
-* Case 2: Et stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære. 
+* #### Case 2: Et stor gamingfirma skal udvikle et nyt spil til spillemarked som firmaet forventer at blive rigtigt populære. 
 
- Agile skal klart bruges i dette projekt. Da det er et stort projekt med mange medarbejder er det vigtigt at have mulighed for at ændre i arbejdsprocessen undervejs. Der kan opstå sygdom og andre problemer som skaber forsinkelse i processen og det er vigtigt at kunne arbejde flydende. Derudover er det forventet at blive et populært spil, så der vil være videreudvikling på spillet, og her hjælper Agile også med kunne hurtigt komme videre med opgaverne uden at skulle starte forfra med udviklingsprocessen.
+  Agile skal klart bruges i dette projekt. Da det er et stort projekt med mange medarbejder er det vigtigt at have mulighed for at ændre i arbejdsprocessen undervejs. Der kan opstå sygdom og andre problemer som skaber forsinkelse i processen og det er vigtigt at kunne arbejde flydende. Derudover er det forventet at blive et populært spil, så der vil være videreudvikling på spillet, og her hjælper Agile også med kunne hurtigt komme videre med opgaverne uden at skulle starte forfra med udviklingsprocessen.
 
-* Case 3: Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation)
+* #### Case 3: Firmaet skal udvikle en app som en udvalgt gruppe af befolkning skal anvende. Firmaet afgøre selv design hvor brugerne bare selv må lære at bruge app’engennem en serie af vejledninger. (f.eks. itsLearningapplikation)
 
- Her er det nok en præferencesag, hvad der vælges. Personligt ville jeg vælge Agile, da jeg er mest bekendt med denne metode og jeg kan lide at det er en mere fleksibel metode. Men da der ikke forventes meget feedback eller ændringer i projektet kan vandfaldsmetoden sagtens også bruges til dette projekt.
+  Her er det nok en præferencesag, hvad der vælges. Personligt ville jeg vælge Agile, da jeg er mest bekendt med denne metode og jeg kan lide at det er en mere fleksibel metode. Men da der ikke forventes meget feedback eller ændringer i projektet kan vandfaldsmetoden sagtens også bruges til dette projekt.
+
+### User story
+
+* #### Åben programmet  
+  Her vil du blive mødt med en starts skærm med 3 valgmuligheder. 
+
+  _1. Søg efter fag_  
+_2. Søg efter lærer_  
+_3. Søg efter elev_)  
+Vælg "1. Søg efter fag" ved at skrive "1" og tryk på "enter"-knappen
+
+* #### Angiv fag  
+  Du vil blive givet nogle valgmuligheder.  
+For at vælge skal du skrive ordet og trykke på "enter"-knappen (Vær opmærksom på store og små bogstaver)
