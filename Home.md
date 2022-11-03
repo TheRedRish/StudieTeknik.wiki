@@ -53,7 +53,7 @@ For at vælge skal du skrive ordet og trykke på "enter"-knappen (Vær opmærkso
 ### Design:  
 
 #### Wireframe:
-![image](https://user-images.githubusercontent.com/103194631/199681796-cd17a887-bb3f-4f84-822f-8a2a3427f9a7.png)
+![image](https://user-images.githubusercontent.com/103194631/199683999-36e765e1-4477-42e3-8494-f67060f6bd44.png)
 
 #### Mockup: 
 ![image](https://user-images.githubusercontent.com/103194631/199683608-0b02fab1-be43-4ec6-b7f1-a2795caa4ed7.png)
