@@ -49,3 +49,11 @@ For at vælge skal du skrive ordet og trykke på "enter"-knappen (Vær opmærkso
   Du vil nu se den givne lærere og elever for det valgte fag.
 
 ### Use Case: [Use Case](https://github.com/TheRedRish/StudieTeknik/wiki/Use-Case)
+
+### Design:  
+
+#### Wireframe:
+![image](https://user-images.githubusercontent.com/103194631/199681796-cd17a887-bb3f-4f84-822f-8a2a3427f9a7.png)
+
+#### Mockup: 
+![image](https://user-images.githubusercontent.com/103194631/199683608-0b02fab1-be43-4ec6-b7f1-a2795caa4ed7.png)
